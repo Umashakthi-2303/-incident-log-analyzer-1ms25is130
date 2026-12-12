@@ -1,0 +1,240 @@
+2026-12-02 10:14:00 INFO Service started successfully
+2026-12-02 10:14:01 INFO Service started successfully
+2026-12-02 10:14:02 INFO Service started successfully
+2026-12-02 10:14:03 INFO Service started successfully
+2026-12-02 10:14:04 INFO Service started successfully
+2026-12-02 10:14:05 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:06 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:07 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:08 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:09 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:10 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:11 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:12 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:13 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:14 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:15 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:16 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:17 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:18 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:19 WARN Rate limit exceeded
+2026-12-02 10:14:20 WARN External service retry failed attempt=3
+2026-12-02 10:14:21 ERROR API returned HTTP 503
+2026-12-02 10:14:22 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:23 WARN Rate limit exceeded
+2026-12-02 10:14:24 WARN External service retry failed attempt=3
+2026-12-02 10:14:25 ERROR API returned HTTP 503
+2026-12-02 10:14:26 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:27 WARN Rate limit exceeded
+2026-12-02 10:14:28 WARN External service retry failed attempt=3
+2026-12-02 10:14:29 ERROR API returned HTTP 503
+2026-12-02 10:14:30 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:31 WARN Rate limit exceeded
+2026-12-02 10:14:32 WARN External service retry failed attempt=3
+2026-12-02 10:14:33 ERROR API returned HTTP 503
+2026-12-02 10:14:34 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:35 WARN Rate limit exceeded
+2026-12-02 10:14:36 WARN External service retry failed attempt=3
+2026-12-02 10:14:37 ERROR API returned HTTP 503
+2026-12-02 10:14:38 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:39 WARN Rate limit exceeded
+2026-12-02 10:14:40 WARN External service retry failed attempt=3
+2026-12-02 10:14:41 ERROR API returned HTTP 503
+2026-12-02 10:14:42 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:43 WARN Rate limit exceeded
+2026-12-02 10:14:44 WARN External service retry failed attempt=3
+2026-12-02 10:14:45 ERROR API returned HTTP 503
+2026-12-02 10:14:46 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:47 WARN Rate limit exceeded
+2026-12-02 10:14:48 WARN External service retry failed attempt=3
+2026-12-02 10:14:49 ERROR API returned HTTP 503
+2026-12-02 10:14:50 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:51 WARN Rate limit exceeded
+2026-12-02 10:14:52 WARN External service retry failed attempt=3
+2026-12-02 10:14:53 ERROR API returned HTTP 503
+2026-12-02 10:14:54 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:55 WARN Rate limit exceeded
+2026-12-02 10:14:56 WARN External service retry failed attempt=3
+2026-12-02 10:14:57 ERROR API returned HTTP 503
+2026-12-02 10:14:58 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:14:59 WARN Rate limit exceeded
+2026-12-02 10:15:00 WARN External service retry failed attempt=3
+2026-12-02 10:15:01 ERROR API returned HTTP 503
+2026-12-02 10:15:02 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:03 WARN Rate limit exceeded
+2026-12-02 10:15:04 WARN External service retry failed attempt=3
+2026-12-02 10:15:05 ERROR API returned HTTP 503
+2026-12-02 10:15:06 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:07 WARN Rate limit exceeded
+2026-12-02 10:15:08 WARN External service retry failed attempt=3
+2026-12-02 10:15:09 ERROR API returned HTTP 503
+2026-12-02 10:15:10 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:11 WARN Rate limit exceeded
+2026-12-02 10:15:12 WARN External service retry failed attempt=3
+2026-12-02 10:15:13 ERROR API returned HTTP 503
+2026-12-02 10:15:14 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:15 WARN Rate limit exceeded
+2026-12-02 10:15:16 WARN External service retry failed attempt=3
+2026-12-02 10:15:17 ERROR API returned HTTP 503
+2026-12-02 10:15:18 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:19 WARN Rate limit exceeded
+2026-12-02 10:15:20 WARN External service retry failed attempt=3
+2026-12-02 10:15:21 ERROR API returned HTTP 503
+2026-12-02 10:15:22 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:23 WARN Rate limit exceeded
+2026-12-02 10:15:24 WARN External service retry failed attempt=3
+2026-12-02 10:15:25 ERROR API returned HTTP 503
+2026-12-02 10:15:26 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:27 WARN Rate limit exceeded
+2026-12-02 10:15:28 WARN External service retry failed attempt=3
+2026-12-02 10:15:29 ERROR API returned HTTP 503
+2026-12-02 10:15:30 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:31 WARN Rate limit exceeded
+2026-12-02 10:15:32 WARN External service retry failed attempt=3
+2026-12-02 10:15:33 ERROR API returned HTTP 503
+2026-12-02 10:15:34 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:35 WARN Rate limit exceeded
+2026-12-02 10:15:36 WARN External service retry failed attempt=3
+2026-12-02 10:15:37 ERROR API returned HTTP 503
+2026-12-02 10:15:38 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:39 WARN Rate limit exceeded
+2026-12-02 10:15:40 WARN External service retry failed attempt=3
+2026-12-02 10:15:41 ERROR API returned HTTP 503
+2026-12-02 10:15:42 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:43 WARN Rate limit exceeded
+2026-12-02 10:15:44 WARN External service retry failed attempt=3
+2026-12-02 10:15:45 ERROR API returned HTTP 503
+2026-12-02 10:15:46 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:47 WARN Rate limit exceeded
+2026-12-02 10:15:48 WARN External service retry failed attempt=3
+2026-12-02 10:15:49 ERROR API returned HTTP 503
+2026-12-02 10:15:50 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:51 WARN Rate limit exceeded
+2026-12-02 10:15:52 WARN External service retry failed attempt=3
+2026-12-02 10:15:53 ERROR API returned HTTP 503
+2026-12-02 10:15:54 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:55 WARN Rate limit exceeded
+2026-12-02 10:15:56 WARN External service retry failed attempt=3
+2026-12-02 10:15:57 ERROR API returned HTTP 503
+2026-12-02 10:15:58 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:15:59 WARN Rate limit exceeded
+2026-12-02 10:16:00 WARN External service retry failed attempt=3
+2026-12-02 10:16:01 ERROR API returned HTTP 503
+2026-12-02 10:16:02 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:03 WARN Rate limit exceeded
+2026-12-02 10:16:04 WARN External service retry failed attempt=3
+2026-12-02 10:16:05 ERROR API returned HTTP 503
+2026-12-02 10:16:06 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:07 WARN Rate limit exceeded
+2026-12-02 10:16:08 WARN External service retry failed attempt=3
+2026-12-02 10:16:09 ERROR API returned HTTP 503
+2026-12-02 10:16:10 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:11 WARN Rate limit exceeded
+2026-12-02 10:16:12 WARN External service retry failed attempt=3
+2026-12-02 10:16:13 ERROR API returned HTTP 503
+2026-12-02 10:16:14 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:15 WARN Rate limit exceeded
+2026-12-02 10:16:16 WARN External service retry failed attempt=3
+2026-12-02 10:16:17 ERROR API returned HTTP 503
+2026-12-02 10:16:18 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:19 WARN Rate limit exceeded
+2026-12-02 10:16:20 WARN External service retry failed attempt=3
+2026-12-02 10:16:21 ERROR API returned HTTP 503
+2026-12-02 10:16:22 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:23 WARN Rate limit exceeded
+2026-12-02 10:16:24 WARN External service retry failed attempt=3
+2026-12-02 10:16:25 ERROR API returned HTTP 503
+2026-12-02 10:16:26 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:27 WARN Rate limit exceeded
+2026-12-02 10:16:28 WARN External service retry failed attempt=3
+2026-12-02 10:16:29 ERROR API returned HTTP 503
+2026-12-02 10:16:30 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:31 WARN Rate limit exceeded
+2026-12-02 10:16:32 WARN External service retry failed attempt=3
+2026-12-02 10:16:33 ERROR API returned HTTP 503
+2026-12-02 10:16:34 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:35 WARN Rate limit exceeded
+2026-12-02 10:16:36 WARN External service retry failed attempt=3
+2026-12-02 10:16:37 ERROR API returned HTTP 503
+2026-12-02 10:16:38 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:39 WARN Rate limit exceeded
+2026-12-02 10:16:40 WARN External service retry failed attempt=3
+2026-12-02 10:16:41 ERROR API returned HTTP 503
+2026-12-02 10:16:42 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:43 WARN Rate limit exceeded
+2026-12-02 10:16:44 WARN External service retry failed attempt=3
+2026-12-02 10:16:45 ERROR API returned HTTP 503
+2026-12-02 10:16:46 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:47 WARN Rate limit exceeded
+2026-12-02 10:16:48 WARN External service retry failed attempt=3
+2026-12-02 10:16:49 ERROR API returned HTTP 503
+2026-12-02 10:16:50 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:51 WARN Rate limit exceeded
+2026-12-02 10:16:52 WARN External service retry failed attempt=3
+2026-12-02 10:16:53 ERROR API returned HTTP 503
+2026-12-02 10:16:54 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:55 WARN Rate limit exceeded
+2026-12-02 10:16:56 WARN External service retry failed attempt=3
+2026-12-02 10:16:57 ERROR API returned HTTP 503
+2026-12-02 10:16:58 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:16:59 WARN Rate limit exceeded
+2026-12-02 10:17:00 WARN External service retry failed attempt=3
+2026-12-02 10:17:01 ERROR API returned HTTP 503
+2026-12-02 10:17:02 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:03 WARN Rate limit exceeded
+2026-12-02 10:17:04 WARN External service retry failed attempt=3
+2026-12-02 10:17:05 ERROR API returned HTTP 503
+2026-12-02 10:17:06 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:07 WARN Rate limit exceeded
+2026-12-02 10:17:08 WARN External service retry failed attempt=3
+2026-12-02 10:17:09 ERROR API returned HTTP 503
+2026-12-02 10:17:10 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:11 WARN Rate limit exceeded
+2026-12-02 10:17:12 WARN External service retry failed attempt=3
+2026-12-02 10:17:13 ERROR API returned HTTP 503
+2026-12-02 10:17:14 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:15 WARN Rate limit exceeded
+2026-12-02 10:17:16 WARN External service retry failed attempt=3
+2026-12-02 10:17:17 ERROR API returned HTTP 503
+2026-12-02 10:17:18 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:19 WARN Rate limit exceeded
+2026-12-02 10:17:20 WARN External service retry failed attempt=3
+2026-12-02 10:17:21 ERROR API returned HTTP 503
+2026-12-02 10:17:22 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:23 WARN Rate limit exceeded
+2026-12-02 10:17:24 WARN External service retry failed attempt=3
+2026-12-02 10:17:25 ERROR API returned HTTP 503
+2026-12-02 10:17:26 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:27 WARN Rate limit exceeded
+2026-12-02 10:17:28 WARN External service retry failed attempt=3
+2026-12-02 10:17:29 ERROR API returned HTTP 503
+2026-12-02 10:17:30 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:31 WARN Rate limit exceeded
+2026-12-02 10:17:32 WARN External service retry failed attempt=3
+2026-12-02 10:17:33 ERROR API returned HTTP 503
+2026-12-02 10:17:34 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:35 WARN Rate limit exceeded
+2026-12-02 10:17:36 WARN External service retry failed attempt=3
+2026-12-02 10:17:37 ERROR API returned HTTP 503
+2026-12-02 10:17:38 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:39 WARN Rate limit exceeded
+2026-12-02 10:17:40 WARN External service retry failed attempt=3
+2026-12-02 10:17:41 ERROR API returned HTTP 503
+2026-12-02 10:17:42 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:43 WARN Rate limit exceeded
+2026-12-02 10:17:44 WARN External service retry failed attempt=3
+2026-12-02 10:17:45 ERROR API returned HTTP 503
+2026-12-02 10:17:46 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:47 WARN Rate limit exceeded
+2026-12-02 10:17:48 WARN External service retry failed attempt=3
+2026-12-02 10:17:49 ERROR API returned HTTP 503
+2026-12-02 10:17:50 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:51 WARN Rate limit exceeded
+2026-12-02 10:17:52 WARN External service retry failed attempt=3
+2026-12-02 10:17:53 ERROR API returned HTTP 503
+2026-12-02 10:17:54 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:55 WARN Rate limit exceeded
+2026-12-02 10:17:56 WARN External service retry failed attempt=3
+2026-12-02 10:17:57 ERROR API returned HTTP 503
+2026-12-02 10:17:58 ERROR External API HTTP 429 Too Many Requests
+2026-12-02 10:17:59 WARN Rate limit exceeded
