@@ -1,0 +1,37 @@
+test_ambiguous_timeout (test_analyzer.AnalyzerTests.test_ambiguous_timeout) ... ok
+test_bracket_level (test_analyzer.AnalyzerTests.test_bracket_level) ... ok
+test_empty (test_analyzer.AnalyzerTests.test_empty) ... ok
+test_grouping_and_dates (test_analyzer.AnalyzerTests.test_grouping_and_dates) ... ok
+test_invalid_top_n (test_analyzer.AnalyzerTests.test_invalid_top_n) ... ok
+test_llm_mock (test_analyzer.AnalyzerTests.test_llm_mock) ... ok
+test_missing_key (test_analyzer.AnalyzerTests.test_missing_key) ... ok
+test_planted_incidents (test_analyzer.AnalyzerTests.test_planted_incidents) ... ok
+test_redaction (test_analyzer.AnalyzerTests.test_redaction) ... ok
+test_top_n (test_analyzer.AnalyzerTests.test_top_n) ... ok
+test_traceback (test_analyzer.AnalyzerTests.test_traceback) ... ok
+test_unknown (test_analyzer.AnalyzerTests.test_unknown) ... ok
+test_health_and_assets (test_http.HTTPTests.test_health_and_assets) ... 127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /style.css HTTP/1.1" 200 -
+ok
+test_invalid (test_http.HTTPTests.test_invalid) ... 127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 400 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/not-real HTTP/1.1" 404 -
+ok
+test_sample_and_analysis (test_http.HTTPTests.test_sample_and_analysis) ... 127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/samples HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/01_database_pool HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/02_nginx_upstream HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/03_python_config HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/04_disk_full HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "GET /api/sample/05_rate_limit HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 04:20:52] "POST /api/analyze HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.579s
+
+OK

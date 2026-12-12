@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "service": "payments-api",
+    "events": 240,
+    "unique_patterns": 5,
+    "omitted_patterns": 0,
+    "severity_counts": {
+      "INFO": 5,
+      "ERROR": 180,
+      "WARN": 55
+    },
+    "patterns": [
+      {
+        "severity": "ERROR",
+        "pattern": "Database connection pool exhausted: maximum connections reached",
+        "count": 69,
+        "first": "2026-12-02 10:14:05",
+        "last": "2026-12-02 10:17:58",
+        "trace": [],
+        "id": "P1"
+      },
+      {
+        "severity": "ERROR",
+        "pattern": "Database connection timeout after <duration>",
+        "count": 56,
+        "first": "2026-12-02 10:14:19",
+        "last": "2026-12-02 10:17:59",
+        "trace": [],
+        "id": "P2"
+      },
+      {
+        "severity": "ERROR",
+        "pattern": "Checkout HTTP 500",
+        "count": 55,
+        "first": "2026-12-02 10:14:21",
+        "last": "2026-12-02 10:17:57",
+        "trace": [],
+        "id": "P3"
+      },
+      {
+        "severity": "WARN",
+        "pattern": "Payment service retry=<id> attempt=<id>",
+        "count": 55,
+        "first": "2026-12-02 10:14:20",
+        "last": "2026-12-02 10:17:56",
+        "trace": [],
+        "id": "P4"
+      },
+      {
+        "severity": "INFO",
+        "pattern": "Service started successfully",
+        "count": 5,
+        "first": "2026-12-02 10:14:00",
+        "last": "2026-12-02 10:14:04",
+        "trace": [],
+        "id": "P5"
+      }
+    ]
+  },
+  "metrics": {
+    "raw_lines": 240,
+    "events": 240,
+    "unique_patterns": 5,
+    "patterns_sent": 5,
+    "duplicates_grouped": 235,
+    "raw_tokens": 4037,
+    "summary_tokens": 452,
+    "token_reduction_pct": 88.8,
+    "token_method": "Regex word/punctuation proxy (not API billing tokens)",
+    "raw_bytes": 16004,
+    "summary_bytes": 957
+  },
+  "mode": "offline rules (not LLM)",
+  "timeline": [
+    {
+      "time": "2026-12-02 10:14:00",
+      "last": "2026-12-02 10:14:04",
+      "severity": "INFO",
+      "event": "Service started successfully",
+      "count": 5,
+      "evidence": [
+        "P5"
+      ]
+    },
+    {
+      "time": "2026-12-02 10:14:05",
+      "last": "2026-12-02 10:17:58",
+      "severity": "ERROR",
+      "event": "Database connection pool exhausted: maximum connections reached",
+      "count": 69,
+      "evidence": [
+        "P1"
+      ]
+    },
+    {
+      "time": "2026-12-02 10:14:19",
+      "last": "2026-12-02 10:17:59",
+      "severity": "ERROR",
+      "event": "Database connection timeout after <duration>",
+      "count": 56,
+      "evidence": [
+        "P2"
+      ]
+    },
+    {
+      "time": "2026-12-02 10:14:20",
+      "last": "2026-12-02 10:17:56",
+      "severity": "WARN",
+      "event": "Payment service retry=<id> attempt=<id>",
+      "count": 55,
+      "evidence": [
+        "P4"
+      ]
+    },
+    {
+      "time": "2026-12-02 10:14:21",
+      "last": "2026-12-02 10:17:57",
+      "severity": "ERROR",
+      "event": "Checkout HTTP 500",
+      "count": 55,
+      "evidence": [
+        "P3"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "cause": "Database connection pool exhausted",
+      "confidence": "High",
+      "score": 85,
+      "evidence": [
+        "P1",
+        "P2",
+        "P4"
+      ],
+      "reason": "Direct signature: P1; supporting patterns: P2, P4",
+      "steps": [
+        "Inspect active versus maximum pool connections.",
+        "Check connection leaks and long-running transactions.",
+        "Compare pool saturation and database latency."
+      ]
+    },
+    {
+      "cause": "Database or network latency",
+      "confidence": "Medium",
+      "score": 75,
+      "evidence": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "reason": "Direct signature: P2; supporting patterns: P3, P4",
+      "steps": [
+        "Check database reachability and query latency.",
+        "Review network errors and connection pool metrics."
+      ]
+    }
+  ],
+  "next_steps": [
+    "Inspect active versus maximum pool connections.",
+    "Check connection leaks and long-running transactions.",
+    "Compare pool saturation and database latency."
+  ]
+}

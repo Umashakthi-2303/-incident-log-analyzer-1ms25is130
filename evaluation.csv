@@ -1,0 +1,6 @@
+incident,expected_root_cause,top_ranked_root_cause,correct,raw_lines,events,unique_patterns,patterns_sent,duplicates_grouped,raw_tokens,summary_tokens,token_reduction_pct,token_method,raw_bytes,summary_bytes
+01_database_pool,Database connection pool exhausted,Database connection pool exhausted,True,240,240,5,5,235,4037,450,88.9,Regex word/punctuation proxy (not API billing tokens),16004,956
+02_nginx_upstream,Upstream application unavailable,Upstream application unavailable,True,240,240,5,5,235,5229,455,91.3,Regex word/punctuation proxy (not API billing tokens),16967,954
+03_python_config,Missing or invalid application configuration,Missing or invalid application configuration,True,516,240,5,5,235,5555,479,91.4,Regex word/punctuation proxy (not API billing tokens),20768,1018
+04_disk_full,Disk storage exhausted,Disk storage exhausted,True,240,240,5,5,235,3856,439,88.6,Regex word/punctuation proxy (not API billing tokens),11571,873
+05_rate_limit,External dependency rate limiting,External dependency rate limiting,True,240,240,5,5,235,3911,446,88.6,Regex word/punctuation proxy (not API billing tokens),13559,912
